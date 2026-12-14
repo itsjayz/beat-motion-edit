@@ -1,0 +1,6 @@
+node_modules/
+out/
+package-lock.json
+*.mp3
+*.wav
+*.mp4
